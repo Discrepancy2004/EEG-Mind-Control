@@ -1,0 +1,9 @@
+# Data Directory
+
+This directory stores EEG recordings from experiments.
+
+Files are typically named with the format: `<rep>-<outfile>.csv`
+
+Example: `0-recording.csv`, `1-recording.csv`, etc.
+
+**Note:** CSV files are gitignored to avoid committing large data files.

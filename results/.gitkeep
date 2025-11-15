@@ -1,0 +1,5 @@
+# Results Directory
+
+This directory stores analysis outputs, plots, and processed results.
+
+**Note:** Most result files are gitignored. Add important results to version control explicitly if needed.
